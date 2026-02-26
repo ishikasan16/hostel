@@ -1,0 +1,40 @@
+{
+  "settings": {
+    "hostelName": "University Residence Hall",
+    "semester": "Fall 2024",
+    "academicYear": "2024-2025",
+    "contactEmail": "housing@university.edu",
+    "contactPhone": "+1 (555) 123-4567",
+    "officeHours": "Mon-Fri: 9AM - 5PM"
+  },
+  "rooms": [
+    { "id": "R001", "roomNo": "101", "floor": 1, "capacity": 2, "hasAC": true, "hasAttachedWashroom": true, "hasBalcony": false, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "available", "monthlyRent": 450, "roomType": "standard", "createdAt": "2024-01-15T10:00:00Z" },
+    { "id": "R002", "roomNo": "102", "floor": 1, "capacity": 2, "hasAC": true, "hasAttachedWashroom": false, "hasBalcony": false, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "available", "monthlyRent": 400, "roomType": "standard", "createdAt": "2024-01-15T10:00:00Z" },
+    { "id": "R003", "roomNo": "103", "floor": 1, "capacity": 3, "hasAC": false, "hasAttachedWashroom": true, "hasBalcony": true, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "available", "monthlyRent": 380, "roomType": "economy", "createdAt": "2024-01-15T10:00:00Z" },
+    { "id": "R004", "roomNo": "104", "floor": 1, "capacity": 4, "hasAC": true, "hasAttachedWashroom": true, "hasBalcony": true, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "available", "monthlyRent": 550, "roomType": "premium", "createdAt": "2024-01-15T10:00:00Z" },
+    { "id": "R005", "roomNo": "105", "floor": 1, "capacity": 2, "hasAC": false, "hasAttachedWashroom": false, "hasBalcony": false, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "occupied", "monthlyRent": 350, "roomType": "economy", "createdAt": "2024-01-15T10:00:00Z" },
+    { "id": "R006", "roomNo": "201", "floor": 2, "capacity": 2, "hasAC": true, "hasAttachedWashroom": true, "hasBalcony": false, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "available", "monthlyRent": 480, "roomType": "standard", "createdAt": "2024-01-15T10:00:00Z" },
+    { "id": "R007", "roomNo": "202", "floor": 2, "capacity": 2, "hasAC": true, "hasAttachedWashroom": false, "hasBalcony": false, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "maintenance", "monthlyRent": 400, "roomType": "standard", "createdAt": "2024-01-15T10:00:00Z" },
+    { "id": "R008", "roomNo": "203", "floor": 2, "capacity": 3, "hasAC": true, "hasAttachedWashroom": true, "hasBalcony": true, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "available", "monthlyRent": 520, "roomType": "premium", "createdAt": "2024-01-15T10:00:00Z" },
+    { "id": "R009", "roomNo": "204", "floor": 2, "capacity": 4, "hasAC": false, "hasAttachedWashroom": true, "hasBalcony": true, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "available", "monthlyRent": 420, "roomType": "economy", "createdAt": "2024-01-15T10:00:00Z" },
+    { "id": "R010", "roomNo": "301", "floor": 3, "capacity": 1, "hasAC": true, "hasAttachedWashroom": true, "hasBalcony": true, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "available", "monthlyRent": 650, "roomType": "premium", "createdAt": "2024-01-15T10:00:00Z" },
+    { "id": "R011", "roomNo": "302", "floor": 3, "capacity": 2, "hasAC": true, "hasAttachedWashroom": true, "hasBalcony": true, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "available", "monthlyRent": 500, "roomType": "standard", "createdAt": "2024-01-15T10:00:00Z" },
+    { "id": "R012", "roomNo": "303", "floor": 3, "capacity": 2, "hasAC": false, "hasAttachedWashroom": false, "hasBalcony": false, "hasWifi": true, "hasStudyDesk": true, "hasCloset": true, "status": "occupied", "monthlyRent": 320, "roomType": "economy", "createdAt": "2024-01-15T10:00:00Z" }
+  ],
+  "students": [
+    { "id": "S001", "studentId": "STU2024001", "firstName": "John", "lastName": "Smith", "email": "john.smith@student.edu", "phone": "+1 555-0101", "department": "Computer Science", "year": "2nd Year", "preferences": { "needsAC": true, "needsWashroom": true, "needsBalcony": false }, "allocatedRoom": "R005", "allocationDate": "2024-01-20T14:30:00Z", "status": "active" },
+    { "id": "S002", "studentId": "STU2024002", "firstName": "Emily", "lastName": "Johnson", "email": "emily.j@student.edu", "phone": "+1 555-0102", "department": "Mathematics", "year": "1st Year", "preferences": { "needsAC": true, "needsWashroom": false, "needsBalcony": true }, "allocatedRoom": "R005", "allocationDate": "2024-01-20T14:30:00Z", "status": "active" },
+    { "id": "S003", "studentId": "STU2024003", "firstName": "Michael", "lastName": "Brown", "email": "m.brown@student.edu", "phone": "+1 555-0103", "department": "Physics", "year": "3rd Year", "preferences": { "needsAC": false, "needsWashroom": true, "needsBalcony": false }, "allocatedRoom": "R012", "allocationDate": "2024-01-22T09:15:00Z", "status": "active" }
+  ],
+  "allocations": [
+    { "id": "A001", "studentId": "S001", "roomId": "R005", "roomNo": "105", "students": 1, "requirements": { "needsAC": false, "needsWashroom": false }, "allocatedAt": "2024-01-20T14:30:00Z", "status": "active", "notes": "First allocation of the semester" },
+    { "id": "A002", "studentId": "S002", "roomId": "R005", "roomNo": "105", "students": 1, "requirements": { "needsAC": true, "needsWashroom": false }, "allocatedAt": "2024-01-20T14:30:00Z", "status": "active", "notes": "Roommate pairing" },
+    { "id": "A003", "studentId": "S003", "roomId": "R012", "roomNo": "303", "students": 1, "requirements": { "needsAC": false, "needsWashroom": false }, "allocatedAt": "2024-01-22T09:15:00Z", "status": "active", "notes": "" }
+  ],
+  "maintenanceRequests": [],
+  "auditLogs": [
+    { "id": "L001", "action": "SYSTEM_INIT", "description": "System initialized with default data", "user": "System", "timestamp": "2024-01-15T10:00:00Z" },
+    { "id": "L002", "action": "ROOM_ALLOCATED", "description": "Room 105 allocated to student STU2024001", "user": "Admin", "timestamp": "2024-01-20T14:30:00Z" },
+    { "id": "L003", "action": "ROOM_ALLOCATED", "description": "Room 105 allocated to student STU2024002", "user": "Admin", "timestamp": "2024-01-20T14:30:00Z" }
+  ]
+}
